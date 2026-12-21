@@ -115,3 +115,18 @@ else if(q.includes("command"))r="Pour commander : choisis un produit, clique Ajo
 document.getElementById('aiMsgs').innerHTML+="<br><br>👤 "+q+"<br>🤖 "+r;document.getElementById('aiInput').value='';}
 let target=new Date('2027-11-26').getTime();setInterval(()=>{let d=target-Date.now();document.getElementById('countdown').innerText="⏳ Black Friday dans : "+Math.floor(d/86400000)+" jours - Prépare-toi !";},1000);
 </script></body></html>
+<style>
+#cartBtn{position:fixed!important;bottom:20px!important;left:20px!important;right:auto!important;z-index:9999!important}
+#aiBtn{position:fixed!important;bottom:20px!important;right:20px!important;left:auto!important;z-index:9999!important}
+</style>
+<script>
+// FIX PANIER + DROITS
+let panierCount=0, panierTotal=0;
+function fixPanier(nom,prix){
+  panierCount++; panierTotal+=prix;
+  let b=document.getElementById('cartBtn');
+  if(b) b.innerText='Panier : '+panierCount+' - '+panierTotal+' DH';
+  alert(nom+' ajouté ✅');
+}
+</script>
+<p style="text-align:center;font-size:12px;color:#888;padding:10px">© 2026 NexaBusiness - Démo MOHAMED BEAUTY. Tous droits réservés. Démo non utilisable sans autorisation.</p>
