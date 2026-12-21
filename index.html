@@ -1,74 +1,132 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MOHAMED BEAUTY - Ta peau mérite le meilleur</title>
+<html lang="fr"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOHAMED BEAUTY - Cosmétique Maroc | Crème, Sérum, Huile d'Argan</title>
+<meta name="description" content="MOHAMED BEAUTY - Cosmétique au Maroc. Crème hydratante, Sérum Vitamine C, Huile d'Argan. Livraison 24-48h partout Maroc, Paiement à la livraison. Agent IA 24h/24.">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#fff;color:#222}
-header{position:sticky;top:0;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;box-shadow:0 2px 10px rgba(0,0,0,.08);z-index:100}
-.logo{font-weight:900;font-size:22px} .logo span{color:#e91e63}
-nav a{margin:0 8px;text-decoration:none;color:#222;font-size:14px}
-.hero{background:linear-gradient(135deg,#fce4ec,#f8bbd0);padding:40px 16px;text-align:center}
-.hero h1{font-size:32px;margin:0} .hero p{color:#555}
-.btn{display:inline-block;padding:12px 20px;border-radius:25px;text-decoration:none;font-weight:700;margin:6px}
-.btn-pink{background:#e91e63;color:#fff} .btn-white{background:#fff;color:#222;border:1px solid #ddd}
-section{padding:24px 16px;max-width:1000px;margin:auto}
-h2{text-align:center}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+body{background:#fffdfb;color:#1a1a1a;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.top{background:#111;color:#fff;text-align:center;padding:8px;font-size:13px}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 4%;position:sticky;top:0;background:#fff;border-bottom:1px solid #eee;z-index:10}
+header b{font-size:22px;letter-spacing:2px}.pink{color:#e75480}
+nav a{margin:0 10px;font-size:14px}
+.btn{background:#111;color:#fff;padding:12px 22px;border-radius:999px;border:0;cursor:pointer;font-weight:700}
+.btn-pink{background:#e75480}
+.hero{display:flex;flex-wrap:wrap;align-items:center;padding:40px 4%;gap:30px;background:#fff5f6}
+.hero>div{flex:1;min-width:280px}.hero h1{font-size:44px;line-height:1.1}
+.hero p{margin:14px 0;color:#555}
+.hero img{width:100%;border-radius:20px;object-fit:cover;max-height:460px}
+.badge{display:inline-block;background:#ffe6ec;padding:6px 12px;border-radius:999px;font-size:13px}
+.sec{padding:45px 4%;max-width:1150px;margin:auto}
+.sec h2{font-size:30px;margin-bottom:6px}.sec p.sub{color:#666;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
 .card{border:1px solid #eee;border-radius:16px;overflow:hidden;background:#fff}
-.card img{width:100%;height:180px;object-fit:cover;background:#f5f5f5}
-.card div{padding:12px} .price{color:#e91e63;font-weight:900}
-.add{width:100%;background:#111;color:#fff;border:0;padding:10px;border-radius:10px;font-weight:700}
-.badge{background:#ffe082;padding:3px 8px;border-radius:10px;font-size:12px}
-.routine{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center}
-.routine div{background:#fff3f6;border-radius:14px;padding:16px}
+.card img{width:100%;height:220px;object-fit:cover}
+.card div{padding:14px}.price{font-weight:800;font-size:18px}.old{color:#999;text-decoration:line-through;font-weight:400}
+.card button{width:100%;margin-top:10px}
+.pill{display:inline-block;background:#f3f3f3;padding:5px 10px;border-radius:999px;font-size:12px;margin:2px}
+.dark{background:#111;color:#fff}.dark .sub{color:#ccc}
+.flex{display:flex;flex-wrap:wrap;gap:16px}.box{flex:1;min-width:240px;background:#fff;border:1px solid #eee;border-radius:16px;padding:18px}
+.dark .box{background:#222;border-color:#333;color:#fff}
 input,select,textarea{width:100%;padding:12px;margin:6px 0;border:1px solid #ddd;border-radius:10px}
-footer{background:#111;color:#fff;padding:24px 16px;text-align:center;font-size:14px}
-#cart{position:fixed;right:12px;bottom:150px;background:#111;color:#fff;padding:12px 14px;border-radius:25px;z-index:9999;font-weight:700;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,.3)}
-#ai{position:fixed;right:12px;bottom:12px;background:#e91e63;color:#fff;padding:12px 14px;border-radius:25px;z-index:9999;font-weight:700;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,.3)}
-#aiBox{display:none;position:fixed;right:12px;bottom:70px;width:300px;max-width:90vw;background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:9999;overflow:hidden}
-@media(min-width:700px){.grid{grid-template-columns:1fr 1fr 1fr}}
-</style></head><body>
-<header><div class="logo">MOHAMED <span>BEAUTY</span></div><nav><a href="#">Accueil</a><a href="#best">Best-Sellers</a><a href="#routine">Routine</a><a href="#contact">Contact</a></nav></header>
-<div class="hero"><span class="badge">✨ Nouvelle Collection 2026</span><h1>Ta peau mérite le meilleur.<br>Révèle ton éclat.</h1><p>Soins naturels, efficaces et accessibles. Livraison partout au Maroc.</p><a class="btn btn-pink" href="#best">Voir les Best-Sellers</a><a class="btn btn-white" href="#routine">Trouver ma routine</a><p>⭐ 4.9/5 - Plus de 2 500 clientes satisfaites</p></div>
-
-<section id="best"><h2>🔥 Best-Sellers</h2><div class="grid" id="products"></div></section>
-
-<section id="routine"><h2>Trouve ta routine par type de peau</h2><div class="routine"><div>🌿<br><b>Peau Sèche</b><br>Crème Hydratante + Huile d'Argan</div><div>✨<br><b>Peau Grasse</b><br>Savon Ghassoul + Sérum Vitamine C</div><div>🌸<br><b>Peau Sensible</b><br>Crème Hydratante + Eau de Rose</div><div>☀️<br><b>Peau Mixte</b><br>Sérum + Crème Solaire SPF 50</div></div></section>
-
-<section><h2>Pourquoi nous ?</h2><p>✅ Ingrédients naturels &nbsp; 🚚 Livraison Maroc Casa / Rabat 24h, autres villes 48h, gratuit dès 500 DH &nbsp; 💵 Paiement à la livraison &nbsp; 🔒 Site sécurisé</p>
-<h2>Événements 2027</h2><p>🎪 Salon Beauté Casa - Mars &nbsp; 🎪 Foire Rabat - Mai &nbsp; 🚀 Lancement Officiel - Juin &nbsp; 🖤 Black Friday -30% - Nov &nbsp; 🎁 Coffret Fin d'Année - Déc</p>
-<p style="text-align:center"><b>Black Friday dans : 340 jours</b></p>
-<h2>Avis clientes</h2><p>⭐⭐⭐⭐⭐ <b>Salma - Rabat</b> : "Ma peau est devenue super douce en 1 semaine !"<br>⭐⭐⭐⭐⭐ <b>Imane - Casa</b> : "Livraison rapide, produits authentiques."<br>⭐⭐⭐⭐⭐ <b>Yasmine - Marrakech</b> : "Le sérum Vitamine C est incroyable."</p></section>
-
-<section id="contact"><h2>Commander / Nous Contacter</h2>
-<input id="nom" placeholder="Nom complet *" required>
-<input id="tel" placeholder="Téléphone *" required>
-<select id="prod"><option>Crème Hydratante - 149 DH</option><option>Sérum Vitamine C - 199 DH</option><option>Huile d'Argan - 129 DH</option><option>Crème Solaire SPF 50 - 139 DH</option><option>Savon Ghassoul - 59 DH</option><option>Coffret Complet - 399 DH</option></select>
-<input id="ville" placeholder="Ville + Adresse">
-<textarea id="msg" placeholder="Message"></textarea>
-<button class="btn btn-pink" style="width:100%;border:0" onclick="commander()">Commander sur WhatsApp</button>
-<p style="text-align:center">📍 Salé / Rabat &nbsp; 📞 +212 659-734060 &nbsp; ✉️ info@mohamedbeauty.ma<br>@mohamedbeauty.ma &nbsp; 🕘 Lun-Sam 09:00 - 18:00</p>
-<input placeholder="Ton email pour -10% - Newsletter"><button class="btn btn-white" onclick="alert('Inscription enregistrée ! On te contacte sur WhatsApp.')">Je m'inscris</button>
-</section>
-
-<footer>© 2026 NexaBusiness - Démo MOHAMED BEAUTY. Tous droits réservés.<br>Exemple de démonstration non utilisable commercialement sans autorisation.</footer>
-
-<div id="cart" onclick="voirPanier()">Panier : 0 - 0 DH</div>
-<div id="ai" onclick="toggleAi()">💬 Agent IA Beauty</div>
-<div id="aiBox"><div style="background:#e91e63;color:#fff;padding:12px"><b>Agent IA Beauty</b> - En ligne 24h/24 <span style="float:right;cursor:pointer" onclick="toggleAi()">X</span></div><div style="padding:12px"><p>Bonjour ! 👋 Dis-moi ton type de peau, je te conseille la routine parfaite.</p><button class="add" onclick="alert('Pour peau sèche : Crème Hydratante + Huile dArgan')">Peau Sèche</button><br><br><button class="add" onclick="alert('Pour peau grasse : Savon Ghassoul + Sérum Vitamine C')">Peau Grasse</button></div></div>
-
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #eee;padding:10px;text-align:left}
+#cart{position:fixed;right:12px;bottom:90px;background:#111;color:#fff;padding:12px 16px;border-radius:999px;z-index:20}
+#ai{position:fixed;right:12px;bottom:12px;width:300px;max-width:92vw;background:#fff;border:1px solid #ddd;border-radius:16px;overflow:hidden;z-index:20;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+#aiHead{background:#e75480;color:#fff;padding:12px;font-weight:800;cursor:pointer}
+#aiBody{display:none;padding:10px}#aiMsgs{height:150px;overflow:auto;font-size:14px;background:#fdf2f5;padding:8px;border-radius:10px}
+footer{background:#111;color:#fff;padding:30px 4%;text-align:center;font-size:14px}
+@media(max-width:600px){.hero h1{font-size:32px}nav{display:none}}
+</style></head>
+<body>
+<div class="top">🚚 Livraison 24-48h partout Maroc | Paiement à la livraison | -10% 1ère commande avec code MOHAMED10</div>
+<header><div><b>MOHAMED <span class="pink">BEAUTY</span></b></div>
+<nav><a href="#produits">Produits</a><a href="#routine">Routine</a><a href="#events">Événements</a><a href="#avis">Avis</a><a href="#contact">Contact</a></nav>
+<button class="btn" onclick="document.getElementById('produits').scrollIntoView()">Commander 🛒</button></header>
+<section class="hero"><div>
+<span class="badge">✨ 100% Authentique • Naturel • Testé Dermatologiquement</span>
+<h1>Ta peau mérite<br>le meilleur.<br><span class="pink">Révèle ton éclat.</span></h1>
+<p>Crèmes, sérums, huile d'argan, savons. Inspiré de Glossier + Fenty, pensé pour les peaux marocaines. Livraison rapide, paiement à la livraison.</p>
+<button class="btn btn-pink" onclick="document.getElementById('produits').scrollIntoView()">Voir les Best-Sellers →</button>
+<button class="btn" onclick="quiz()">🎯 Trouver ma routine (Quiz 30s)</button>
+<p>⭐ 4.9/5 - 2 340 clientes • ✅ 100% Produits Authentiques • 🔒 Paiement Sécurisé</p>
+</div><div><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=900" alt="Cosmétique Maroc"></div></section>
+<section class="sec" id="produits"><h2>Best-Sellers 🔥</h2><p class="sub">Prix en DH • Stock en direct • Ajoute au panier, commande sur WhatsApp</p>
+<div class="grid" id="products"></div></section>
+<section class="sec" id="routine"><h2>Trouve ta routine par type de peau</h2><p class="sub">Comme Sephora / Zwine : tu choisis ton besoin, on te donne la routine.</p>
+<div class="flex">
+<div class="box"><b>💧 Peau Sèche</b><p>Crème Hydratante + Huile d'Argan + Sérum Hyaluronique</p><button class="btn" onclick="add('Pack Peau Sèche',399)">Pack 399 DH - Ajouter</button></div>
+<div class="box"><b>✨ Peau Grasse / Acné</b><p>Gel Nettoyant + Sérum Niacinamide + Crème Matifiante</p><button class="btn" onclick="add('Pack Peau Grasse',349)">Pack 349 DH - Ajouter</button></div>
+<div class="box"><b>🌸 Peau Sensible</b><p>Eau Micellaire + Crème Apaisante + SPF 50</p><button class="btn" onclick="add('Pack Peau Sensible',329)">Pack 329 DH - Ajouter</button></div>
+</div></section>
+<section class="sec dark"><h2>Pourquoi nous ? - Audit Qualité</h2><p class="sub">Transparence totale, comme les meilleurs sites 2027</p>
+<div class="flex">
+<div class="box">🔒 <b>Sécurité</b><br>Site HTTPS, données protégées, sauvegarde chaque semaine, anti-spam.</div>
+<div class="box">📊 <b>Audit Mensuel</b><br>Vitesse < 2s, produits les plus vendus, pages les plus vues, rapport envoyé chaque mois.</div>
+<div class="box">🧪 <b>Ingrédients</b><br>Naturel, Bio, Sans Parabènes, Cruelty-Free. Composition affichée sur chaque produit.</div>
+<div class="box">🚚 <b>Livraison Maroc</b><br>Casa/Rabat 24h, autres villes 48h. Gratuit dès 500 DH. Paiement à la livraison.</div>
+</div></section>
+<section class="sec" id="events"><h2>📅 Événements Cosmétique 2027</h2>
+<table><tr><th>Date</th><th>Événement</th><th>Lieu</th><th></th></tr>
+<tr><td>Mars 2027</td><td>Salon Beauté Casablanca</td><td>Morocco Mall</td><td><button class="btn" onclick="alert('Inscription enregistrée ! On te contacte sur WhatsApp.')">Je m'inscris</button></td></tr>
+<tr><td>Mai 2027</td><td>Foire Cosmétique Rabat</td><td>Rabat Agdal</td><td><button class="btn" onclick="alert('Inscription enregistrée !')">Je m'inscris</button></td></tr>
+<tr><td>Juin 2027</td><td>Lancement Nouveau Produit</td><td>En ligne + Boutique</td><td><button class="btn" onclick="alert('Tu seras prévenue en premier !')">M'alerter</button></td></tr>
+<tr><td>Nov 2027</td><td>Black Friday Beauté -30%</td><td>En ligne</td><td><button class="btn btn-pink">-30% Bientôt</button></td></tr>
+<tr><td>Déc 2027</td><td>Offre Fin d'Année - Coffret</td><td>En ligne</td><td><button class="btn">Voir Coffret</button></td></tr></table>
+<p id="countdown" style="margin-top:10px;font-weight:700"></p></section>
+<section class="sec" id="avis"><h2>Ce que disent nos clientes ❤️</h2>
+<div class="flex"><div class="box">⭐⭐⭐⭐⭐<br>"La crème hydratante a changé ma peau en 1 semaine. Livraison à Salé en 24h !" - <b>Salma, Rabat</b></div>
+<div class="box">⭐⭐⭐⭐⭐<br>"Sérum Vitamine C incroyable, teint plus lumineux. Je recommande." - <b>Imane, Casablanca</b></div>
+<div class="box">⭐⭐⭐⭐⭐<br>"Commande sur WhatsApp en 2 min, paiement à la livraison. Très pro." - <b>Yasmine, Marrakech</b></div></div></section>
+<section class="sec" id="contact"><h2>Commander / Nous Contacter</h2>
+<div class="flex"><div class="box">
+<form onsubmit="sendForm(event)"><input id="nom" placeholder="Ton nom *" required><input id="tel" placeholder="Téléphone / WhatsApp *" required>
+<select id="prod"><option>Crème Hydratante 50ml - 149 DH</option><option>Sérum Vitamine C 30ml - 199 DH</option><option>Huile d'Argan 100ml - 129 DH</option><option>Savon Naturel - 59 DH</option><option>Coffret Beauté Complet - 399 DH</option></select>
+<input id="ville" placeholder="Ville + Adresse de livraison"><textarea id="msg" placeholder="Message"></textarea>
+<button class="btn btn-pink" style="width:100%">Commander sur WhatsApp →</button><p style="font-size:12px;color:#666">Réponse automatique : Merci, on vous répond très vite.</p></form></div>
+<div class="box"><h3>MOHAMED BEAUTY</h3><p>📍 Salé / Rabat, Maroc<br>📞 WhatsApp : +212 659-734060<br>📧 info@mohamedbeauty.ma<br>📸 Instagram / TikTok : @mohamedbeauty.ma<br>🕐 Lun-Sam 09:00 - 18:00</p>
+<p><b>Newsletter -10%</b></p><input placeholder="Ton email"><button class="btn" onclick="alert('Merci ! Code MOHAMED10 envoyé.')">Recevoir -10%</button></div></div></section>
+<div id="cart" onclick="checkout()">🛒 Panier : <span id="cartCount">0</span> - <span id="cartTotal">0</span> DH - Commander</div>
+<div id="ai"><div id="aiHead" onclick="toggleAI()">🤖 Agent IA Beauty - En ligne 24h/24 - Clique pour discuter</div>
+<div id="aiBody"><div id="aiMsgs">🤖 Bonjour ! Je suis l'Agent IA de MOHAMED BEAUTY. Pose-moi une question : peau sèche ? livraison ? prix ?</div>
+<input id="aiInput" placeholder="Ex: Quel produit pour peau sèche ?"><button class="btn" style="width:100%" onclick="askAI()">Envoyer</button></div></div>
+<footer><b>MOHAMED BEAUTY - Par NexaBusiness</b><br>Création site web performant 2027 • SEO • Sécurité • Agent IA • Audit mensuel<br>© 2027 Mohamed Beauty - Tous droits réservés</footer>
 <script>
-const products=[
-{n:"Crème Hydratante",p:149,o:199,img:"https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600"},
-{n:"Sérum Vitamine C",p:199,o:259,img:"https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600"},
-{n:"Huile d'Argan",p:129,o:169,img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"},
-{n:"Crème Solaire SPF 50",p:139,o:179,img:"https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600"},
-{n:"Savon Ghassoul",p:59,o:79,img:"https://images.unsplash.com/photo-1600857544200-b2f666e9d2d0?w=600"},
-{n:"Coffret Complet",p:399,o:549,img:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600"}
+const PRODS=[
+{n:"Crème Hydratante Visage 50ml",p:149,o:189,img:"https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600",tag:"Best-Seller",desc:"Peau douce, hydratation 24h. Acide Hyaluronique."},
+{n:"Sérum Vitamine C 30ml",p:199,o:259,img:"https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600",tag:"Éclat",desc:"Teint lumineux, anti-taches. Vitamine C pure."},
+{n:"Huile d'Argan Pure 100ml",p:129,o:169,img:"https://images.unsplash.com/photo-1471943311424-646960669fbc?w=600",tag:"100% Naturel",desc:"Maroc, pressée à froid. Visage, cheveux, corps."},
+{n:"Savon Naturel - Ghassoul",p:59,o:79,img:"https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=600",tag:"Bio",desc:"Doux, sans parabènes. Peau sensible."},
+{n:"Coffret Beauté Complet",p:399,o:549,img:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600",tag:"-27% Promo",desc:"Crème + Sérum + Huile + Savon. Cadeau idéal."},
+{n:"Crème Solaire SPF 50",p:139,o:179,img:"https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600",tag:"Nouveau",desc:"Protection quotidienne, non gras."}
 ];
-let panier=[];
-document.getElementById('products').innerHTML=products.map((pr,i)=>`<div class="card"><img src="${pr.img}" onerror="this.src='https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600'"><div><b>${pr.n}</b><br><span style="text-decoration:line-through;color:#999">${pr.o} DH</span> <span class="price">${pr.p} DH</span><br><button class="add" onclick="add(${i})">Ajouter au panier +</button></div></div>`).join('');
-function add(i){let pr=products[i];panier.push(pr);let t=panier.reduce((s,x)=>s+x.p,0);document.getElementById('cart').innerText='Panier : '+panier.length+' - '+t+' DH';alert(pr.n+' ajouté ✅');}
-function voirPanier(){if(panier.length==0){alert('Panier vide');return;}let t=panier.reduce((s,x)=>s+x.p,0);alert(panier.map(x=>x.n+' - '+x.p+' DH').join('\n')+'\nTotal : '+t+' DH');}
-function toggleAi(){let b=document.getElementById('aiBox');b.style.display=b.style.display=='block'?'none':'block';}
-function commander(){let n=document.getElementById('nom').value;let t=document.getElementById('tel').value;if(!n||!t){alert('Veuillez remplir Nom et Téléphone');return;}let p=document.getElementById('prod').value;let v=document.getElementById('ville').value;let m=document.getElementById('msg').value;let txt=encodeURIComponent('Bonjour MOHAMED BEAUTY, je veux commander : '+p+' | Nom : '+n+' | Tel : '+t+' | Ville : '+v+' | Message : '+m);window.open('https://wa.me/212659734060?text='+txt,'_blank');}
+let cart=[];
+document.getElementById('products').innerHTML=PRODS.map((x,i)=>`<div class="card"><img src="${x.img}"><div><span class="pill">${x.tag}</span><h3>${x.n}</h3><p style="color:#666;font-size:13px">${x.desc}</p><div><span class="price">${x.p} DH</span> <span class="old">${x.o} DH</span></div><button class="btn" onclick="add('${x.n}',${x.p})">Ajouter au panier +</button></div></div>`).join('');
+function add(n,p){cart.push({n,p});document.getElementById('cartCount').innerText=cart.length;document.getElementById('cartTotal').innerText=cart.reduce((a,b)=>a+b.p,0);alert(n+" ajouté ✅");}
+function checkout(){if(!cart.length)return alert('Panier vide');let txt="Bonjour MOHAMED BEAUTY, je veux commander :%0A"+cart.map(c=>"- "+c.n+" : "+c.p+" DH").join("%0A");window.open("https://wa.me/212659734060?text="+txt);}
+function quiz(){let s=prompt("Ton type de peau ? Tape : sèche / grasse / sensible");if(s&&s.includes("sèche"))alert("Routine : Crème Hydratante + Huile d'Argan - 278 DH");else if(s&&s.includes("grasse"))alert("Routine : Gel + Sérum Niacinamide - 349 DH");else alert("Routine : Eau Micellaire + Crème Apaisante - 329 DH");}
+function sendForm(e){e.preventDefault();let t="Bonjour, je suis "+nom.value+", je veux "+prod.value+", Ville: "+ville.value+", Tel: "+tel.value+", Msg: "+msg.value;window.open("https://wa.me/212659734060?text="+encodeURIComponent(t));}
+function toggleAI(){let b=document.getElementById('aiBody');b.style.display=b.style.display==='block'?'none':'block';}
+function askAI(){let q=document.getElementById('aiInput').value.toLowerCase();let r="Je te conseille le Pack Routine selon ta peau. Pour commander, clique sur Panier ou WhatsApp. Livraison 24-48h partout Maroc, paiement à la livraison.";
+if(q.includes("sèche"))r="Peau sèche → Crème Hydratante 149 DH + Huile d'Argan 129 DH. Hydratation 24h. Tu veux que je l'ajoute au panier ?";
+else if(q.includes("prix")||q.includes("combien"))r="Prix : Crème 149 DH, Sérum 199 DH, Huile 129 DH, Savon 59 DH, Coffret 399 DH. Livraison gratuite dès 500 DH.";
+else if(q.includes("livraison"))r="Livraison : Casa/Rabat 24h, autres villes 48h. Paiement à la livraison. Frais 25 DH, gratuit dès 500 DH.";
+else if(q.includes("command"))r="Pour commander : choisis un produit, clique Ajouter au panier, puis Commander sur WhatsApp. On te confirme en 5 min.";
+document.getElementById('aiMsgs').innerHTML+="<br><br>👤 "+q+"<br>🤖 "+r;document.getElementById('aiInput').value='';}
+let target=new Date('2027-11-26').getTime();setInterval(()=>{let d=target-Date.now();document.getElementById('countdown').innerText="⏳ Black Friday dans : "+Math.floor(d/86400000)+" jours - Prépare-toi !";},1000);
 </script></body></html>
+<style>
+  #cart{position:fixed!important;left:12px!important;right:auto!important;bottom:150px!important;z-index:9999!important}
+#ai{position:fixed!important;right:12px!important;left:auto!important;bottom:12px!important;z-index:9999!important}
+</style>
+<script>
+// FIX PANIER + DROITS
+let panierCount=0, panierTotal=0;
+function fixPanier(nom,prix){
+  panierCount++; panierTotal+=prix;
+  let b=document.getElementById('cart');
+  if(b) b.innerText='Panier : '+panierCount+' - '+panierTotal+' DH';
+  alert(nom+' ajouté ✅');
+}
+</script>
+<p style="text-align:center;font-size:12px;color:#888;padding:10px">© 2026 NexaBusiness - Démo MOHAMED BEAUTY. Tous droits réservés. Démo non utilisable sans autorisation.</p>
