@@ -98,7 +98,7 @@ const PRODS=[
 {n:"Huile d'Argan Pure 100ml",p:129,o:169,img:"https://images.unsplash.com/photo-1471943311424-646960669fbc?w=600",tag:"100% Naturel",desc:"Maroc, pressée à froid. Visage, cheveux, corps."},
 {n:"Savon Naturel - Ghassoul",p:59,o:79,img:"https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=600",tag:"Bio",desc:"Doux, sans parabènes. Peau sensible."},
 {n:"Coffret Beauté Complet",p:399,o:549,img:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600",tag:"-27% Promo",desc:"Crème + Sérum + Huile + Savon. Cadeau idéal."},
-{n:"Crème Solaire SPF 50",p:139,o:179,img:"https://images.unsplash.com/photo-1556229010-6c3f2c9ca72a?w=600",tag:"Nouveau",desc:"Protection quotidienne, non gras."}
+{n:"Crème Solaire SPF 50",p:139,o:179,img:"https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600",tag:"Nouveau",desc:"Protection quotidienne, non gras."}
 ];
 let cart=[];
 document.getElementById('products').innerHTML=PRODS.map((x,i)=>`<div class="card"><img src="${x.img}"><div><span class="pill">${x.tag}</span><h3>${x.n}</h3><p style="color:#666;font-size:13px">${x.desc}</p><div><span class="price">${x.p} DH</span> <span class="old">${x.o} DH</span></div><button class="btn" onclick="add('${x.n}',${x.p})">Ajouter au panier +</button></div></div>`).join('');
@@ -116,7 +116,7 @@ document.getElementById('aiMsgs').innerHTML+="<br><br>👤 "+q+"<br>🤖 "+r;doc
 let target=new Date('2027-11-26').getTime();setInterval(()=>{let d=target-Date.now();document.getElementById('countdown').innerText="⏳ Black Friday dans : "+Math.floor(d/86400000)+" jours - Prépare-toi !";},1000);
 </script></body></html>
 <style>
-  #cart{position:fixed!important;left:12px!important;right:auto!important;bottom:92px!important;z-index:9999!important}
+  #cart{position:fixed!important;left:12px!important;right:auto!important;bottom:150px!important;z-index:9999!important}
 #ai{position:fixed!important;right:12px!important;left:auto!important;bottom:12px!important;z-index:9999!important}
 </style>
 <script>
